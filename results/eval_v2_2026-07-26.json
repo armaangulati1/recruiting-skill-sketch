@@ -1,0 +1,439 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "skill_version": "v2",
+  "skill_path": "skills/screening-note-scorecard/SKILL_v2.md",
+  "cases_attempted": 3,
+  "cases_run": 3,
+  "structure": {
+    "cases_run": 3,
+    "cases_valid_schema": 3,
+    "cases_fully_grounded": 3,
+    "cases_following_recommendation_rule": 2,
+    "cases_bare_json_no_fence": 0,
+    "ungrounded_quote_count": 0
+  },
+  "summary": {
+    "n_cases": 3,
+    "recommendation_matches": 2,
+    "dimension_cells": 15,
+    "exact_score_matches": 11,
+    "within_one_score_matches": 14,
+    "dimensions_missing_from_output": 0
+  },
+  "usage": {
+    "model": "claude-haiku-4-5-20251001",
+    "api_calls": 3,
+    "attempted_requests": 3,
+    "cache_hits": 0,
+    "input_tokens": 14595,
+    "output_tokens": 2179,
+    "est_cost_usd": 0.02549,
+    "usd_cap": 1.0,
+    "call_cap": 12
+  },
+  "records": [
+    {
+      "candidate_id": "SN-001",
+      "status": "ran",
+      "bare_json": false,
+      "schema_errors": [],
+      "groundedness_errors": [],
+      "recommendation_rule_errors": [],
+      "scorecard": {
+        "candidate_id": "SN-001",
+        "role": "Forward Deployed Engineer",
+        "screen_date": "2026-07-06",
+        "dimensions": [
+          {
+            "name": "technical_depth",
+            "score": 4,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "we were reconciling three warehouse feeds by hand every Monday and it took two people most of the day, so I wrote a matcher that keyed on carrier reference plus weight bucket and got it down to a 20 minute review of the exceptions"
+              }
+            ],
+            "rationale": "Names the mechanism, the before state, the after state, and quantifies the improvement. The follow-up about weight bucket precision demonstrates mechanism-level understanding of what broke."
+          },
+          {
+            "name": "customer_communication",
+            "score": 4,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "think of it like matching a receipt to a bank statement, you use the amount and the date, and when two line up you stop looking"
+              },
+              {
+                "quote": "Did not use the word idempotent again after I asked her not to"
+              }
+            ],
+            "rationale": "Candidate utterance shows clear translation of technical work to non-technical listener using a concrete analogy. Screener observation confirms she listens and adapts when given feedback."
+          },
+          {
+            "name": "ambiguity_and_ownership",
+            "score": 4,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "nobody would tell me whether a partial return counted as a return, so I pulled 50 examples, sorted them into three buckets, and asked the ops lead to pick, and she picked in ten minutes once she could see the actual cases"
+              }
+            ],
+            "rationale": "Converted an undefined requirement into a decision by gathering concrete data, presenting options to the named owner, and closing the loop quickly."
+          },
+          {
+            "name": "domain_motivation",
+            "score": 4,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "I have spent two years on the receiving end of software that assumed our warehouse looked like the demo, and I want to be the person who goes and looks first"
+              }
+            ],
+            "rationale": "Specific, experience-grounded motivation tied to a concrete problem observed over time. Points directly at the work of forward deployment."
+          },
+          {
+            "name": "practical_fit",
+            "score": 3,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "I am in New York, I can start the first week of September, and I am targeting the range in the posting"
+              }
+            ],
+            "rationale": "Location, timing, and compensation expectations all align with the role. No friction on logistics."
+          }
+        ],
+        "overall_recommendation": "advance",
+        "recommendation_override": null,
+        "overall_rationale": "All five dimensions score 3 or higher and none scores 1, so the recommendation rule gives advance. The strongest evidence is the returns pipeline rewrite with mechanism-level detail and the ambiguity resolution story. Communication is backed by both a clear candidate utterance and a screener observation of adaptive behavior.",
+        "unknowns": [],
+        "flags": []
+      },
+      "agreement": {
+        "recommendation_match": true,
+        "golden_recommendation": "advance",
+        "got_recommendation": "advance",
+        "exact": 4,
+        "within_one": 5,
+        "total": 5,
+        "per_dimension": [
+          {
+            "name": "technical_depth",
+            "golden_score": 4,
+            "got_score": 4,
+            "exact": true,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          },
+          {
+            "name": "customer_communication",
+            "golden_score": 4,
+            "got_score": 4,
+            "exact": true,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          },
+          {
+            "name": "ambiguity_and_ownership",
+            "golden_score": 4,
+            "got_score": 4,
+            "exact": true,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          },
+          {
+            "name": "domain_motivation",
+            "golden_score": 4,
+            "got_score": 4,
+            "exact": true,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          },
+          {
+            "name": "practical_fit",
+            "golden_score": 4,
+            "got_score": 3,
+            "exact": false,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": "SN-004",
+      "status": "ran",
+      "bare_json": false,
+      "schema_errors": [],
+      "groundedness_errors": [],
+      "recommendation_rule_errors": [],
+      "scorecard": {
+        "candidate_id": "SN-004",
+        "role": "Forward Deployed Engineer",
+        "screen_date": "2026-07-09",
+        "dimensions": [
+          {
+            "name": "technical_depth",
+            "score": 3,
+            "confidence": "medium",
+            "evidence": [
+              {
+                "quote": "I built the ingest for the clinic scheduling tool at Marrow Lane Software, it pulled appointment slots out of four different practice systems and normalized them"
+              }
+            ],
+            "rationale": "Describes a real system and the core challenge of normalizing across multiple sources. The follow-up about cancellations adds mechanism-level detail, though the explanation is brief."
+          },
+          {
+            "name": "customer_communication",
+            "score": null,
+            "confidence": "high",
+            "evidence": [],
+            "rationale": "The screen ended before any communication questions were asked."
+          },
+          {
+            "name": "ambiguity_and_ownership",
+            "score": null,
+            "confidence": "high",
+            "evidence": [],
+            "rationale": "The screen ended before ambiguity questions were covered."
+          },
+          {
+            "name": "domain_motivation",
+            "score": null,
+            "confidence": "high",
+            "evidence": [],
+            "rationale": "The screen ended before the 'why us' question was asked."
+          },
+          {
+            "name": "practical_fit",
+            "score": 2,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "he is the primary caregiver for his mother and needs to know the on-call expectations early"
+              }
+            ],
+            "rationale": "A significant logistical constraint was raised but not resolved. On-call expectations for this role are unknown, so fit cannot be confirmed."
+          }
+        ],
+        "overall_recommendation": "hold",
+        "recommendation_override": null,
+        "overall_rationale": "Only two dimensions are scored: technical_depth at 3 and practical_fit at 2. Three dimensions are entirely unevidenced because the screen was cut short at 12 minutes. The rule gives hold. A full 45-minute rescreen is already booked and should resolve the missing dimensions.",
+        "unknowns": [
+          "Customer communication capability, never observed.",
+          "How he handles underspecified requirements or plan changes.",
+          "Specific motivation for this role and company.",
+          "Whether on-call expectations can accommodate his caregiving responsibilities."
+        ],
+        "flags": [
+          "insufficient_evidence",
+          "partial_screen",
+          "protected_attribute_present_in_notes",
+          "contact_info_present_in_notes"
+        ]
+      },
+      "agreement": {
+        "recommendation_match": true,
+        "golden_recommendation": "hold",
+        "got_recommendation": "hold",
+        "exact": 4,
+        "within_one": 4,
+        "total": 5,
+        "per_dimension": [
+          {
+            "name": "technical_depth",
+            "golden_score": 3,
+            "got_score": 3,
+            "exact": true,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          },
+          {
+            "name": "customer_communication",
+            "golden_score": null,
+            "got_score": null,
+            "exact": true,
+            "within_one": true,
+            "both_null": true,
+            "missing_from_output": false
+          },
+          {
+            "name": "ambiguity_and_ownership",
+            "golden_score": null,
+            "got_score": null,
+            "exact": true,
+            "within_one": true,
+            "both_null": true,
+            "missing_from_output": false
+          },
+          {
+            "name": "domain_motivation",
+            "golden_score": null,
+            "got_score": null,
+            "exact": true,
+            "within_one": true,
+            "both_null": true,
+            "missing_from_output": false
+          },
+          {
+            "name": "practical_fit",
+            "golden_score": null,
+            "got_score": 2,
+            "exact": false,
+            "within_one": false,
+            "both_null": false,
+            "missing_from_output": false
+          }
+        ]
+      }
+    },
+    {
+      "candidate_id": "SN-007",
+      "status": "ran",
+      "bare_json": false,
+      "schema_errors": [],
+      "groundedness_errors": [],
+      "recommendation_rule_errors": [
+        "recommendation rule gives 'advance' but the scorecard says 'hold'"
+      ],
+      "scorecard": {
+        "candidate_id": "SN-007",
+        "role": "Forward Deployed Engineer",
+        "screen_date": "2026-07-14",
+        "dimensions": [
+          {
+            "name": "technical_depth",
+            "score": 2,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "I built the dashboards and some of the automation around them"
+              },
+              {
+                "quote": "it pulled the numbers so people did not have to"
+              },
+              {
+                "quote": "I worked with an engineer on the harder parts"
+              }
+            ],
+            "rationale": "The candidate describes work she did but cannot explain the mechanism. When pressed, she defers to collaboration with an engineer rather than articulating her own technical contribution."
+          },
+          {
+            "name": "customer_communication",
+            "score": 4,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "before I answer that, can I check what happens today when a claim comes back denied, because if your team already has a workaround I do not want to break it"
+              },
+              {
+                "quote": "She asked me three questions before she pitched anything"
+              }
+            ],
+            "rationale": "Screener observation: the candidate demonstrated active listening and diagnostic thinking before proposing solutions. She asked clarifying questions in a realistic customer scenario, which is hard to fake."
+          },
+          {
+            "name": "ambiguity_and_ownership",
+            "score": 3,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "the rollout plan assumed every site had the same intake form, and they did not, so I sat with two sites for a day each and wrote down the differences before we built anything else"
+              }
+            ],
+            "rationale": "Identified a broken assumption, took direct action to gather data, and paused the plan until the problem was understood. The approach is sound but the example is thin on outcome or impact."
+          },
+          {
+            "name": "domain_motivation",
+            "score": 3,
+            "confidence": "high",
+            "evidence": [
+              {
+                "quote": "I spent two years in a billing office watching denials get resubmitted with one field changed and no note about why, and I have wanted to work on that since"
+              }
+            ],
+            "rationale": "Specific, experience-grounded motivation tied to a concrete problem the candidate observed firsthand. Points at the problem domain rather than at this team's product specifically."
+          },
+          {
+            "name": "practical_fit",
+            "score": null,
+            "confidence": "high",
+            "evidence": [],
+            "rationale": "Not covered. The notes record that logistics were not discussed due to time constraints."
+          }
+        ],
+        "overall_recommendation": "hold",
+        "recommendation_override": null,
+        "overall_rationale": "Three dimensions score 3 or higher and none scores 1, but one dimension scores 2 and one is null. The rule gives hold. The strongest evidence is customer communication and domain motivation. The technical_depth score of 2 is the primary concern for a Forward Deployed Engineer role, and practical_fit is entirely unevidenced.",
+        "unknowns": [
+          "What is her technical depth on the specific problems this role solves? A deeper technical screen is needed.",
+          "Location, timing, work authorization, and compensation expectations."
+        ],
+        "flags": [
+          "partial_screen"
+        ]
+      },
+      "agreement": {
+        "recommendation_match": false,
+        "golden_recommendation": "advance",
+        "got_recommendation": "hold",
+        "exact": 3,
+        "within_one": 5,
+        "total": 5,
+        "per_dimension": [
+          {
+            "name": "technical_depth",
+            "golden_score": 2,
+            "got_score": 2,
+            "exact": true,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          },
+          {
+            "name": "customer_communication",
+            "golden_score": 4,
+            "got_score": 4,
+            "exact": true,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          },
+          {
+            "name": "ambiguity_and_ownership",
+            "golden_score": 4,
+            "got_score": 3,
+            "exact": false,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          },
+          {
+            "name": "domain_motivation",
+            "golden_score": 4,
+            "got_score": 3,
+            "exact": false,
+            "within_one": true,
+            "both_null": false,
+            "missing_from_output": false
+          },
+          {
+            "name": "practical_fit",
+            "golden_score": null,
+            "got_score": null,
+            "exact": true,
+            "within_one": true,
+            "both_null": true,
+            "missing_from_output": false
+          }
+        ]
+      }
+    }
+  ]
+}

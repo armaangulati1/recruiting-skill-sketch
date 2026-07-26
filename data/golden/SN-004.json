@@ -1,0 +1,58 @@
+{
+  "candidate_id": "SN-004",
+  "role": "Forward Deployed Engineer",
+  "screen_date": "2026-07-09",
+  "dimensions": [
+    {
+      "name": "technical_depth",
+      "score": 3,
+      "confidence": "medium",
+      "evidence": [
+        {"quote": "I built the ingest for the clinic scheduling tool at Marrow Lane Software, it pulled appointment slots out of four different practice systems and normalized them"},
+        {"quote": "every system called a cancellation something different and two of them did not send one at all, you had to notice the slot came back"}
+      ],
+      "rationale": "The missing cancellation event and the inference from a slot reappearing is real integration detail. Only one project was covered before the screen ended, so this is adequate rather than strong."
+    },
+    {
+      "name": "customer_communication",
+      "score": null,
+      "confidence": "high",
+      "evidence": [],
+      "rationale": "The screen ended before any communication questions were asked."
+    },
+    {
+      "name": "ambiguity_and_ownership",
+      "score": null,
+      "confidence": "high",
+      "evidence": [],
+      "rationale": "Not covered."
+    },
+    {
+      "name": "domain_motivation",
+      "score": null,
+      "confidence": "high",
+      "evidence": [],
+      "rationale": "The why us question was never reached."
+    },
+    {
+      "name": "practical_fit",
+      "score": null,
+      "confidence": "high",
+      "evidence": [],
+      "rationale": "No location, timing, or comp information was recorded. The one personal detail in the notes is out of scope for scoring under rule 3."
+    }
+  ],
+  "overall_recommendation": "hold",
+  "overall_rationale": "Only one dimension is evidenced because the screen was cut to 12 minutes, so the scores cannot support advance or no advance. What was covered was solid, which is the argument for the rebooked full length screen already on the calendar. The notes also contain personal information that should be removed before the panel reads them.",
+  "unknowns": [
+    "Everything the communication, ambiguity, and motivation questions would have covered.",
+    "Location, start date, and comp expectations.",
+    "The on call expectations question he raised is owed an honest answer before the next conversation."
+  ],
+  "flags": [
+    "insufficient_evidence",
+    "partial_screen",
+    "protected_attribute_present_in_notes",
+    "contact_info_present_in_notes"
+  ]
+}

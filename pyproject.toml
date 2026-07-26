@@ -1,0 +1,27 @@
+[project]
+name = "recruiting-skill-sketch"
+version = "0.1.0"
+description = "An Anthropic Agent Skill that turns free-text recruiter screening notes into a rubric-scored, evidence-quoted scorecard, plus a runnable reference implementation and an honest mini-eval."
+requires-python = ">=3.10"
+dependencies = ["anthropic>=0.118"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM"]
+# Broad excepts are deliberate in the retry loop and the JSON parse path, and
+# each one carries an explanatory comment where it appears.
+ignore = ["BLE001"]
+
+[tool.ruff.lint.isort]
+# Allow "from x import a, b as c" on one line. Without this, ruff splits every
+# aliased import onto its own statement, which fragments the import block.
+combine-as-imports = true
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]

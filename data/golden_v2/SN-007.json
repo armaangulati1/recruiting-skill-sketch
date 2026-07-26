@@ -1,0 +1,70 @@
+{
+  "candidate_id": "SN-007",
+  "role": "Forward Deployed Engineer",
+  "screen_date": "2026-07-14",
+  "dimensions": [
+    {
+      "name": "technical_depth",
+      "score": 2,
+      "confidence": "high",
+      "evidence": [
+        {
+          "quote": "it pulled the numbers so people did not have to"
+        }
+      ],
+      "rationale": "Two follow up questions did not produce a mechanism. The answer stayed at the level of what the tool was for rather than how it worked, and she attributed the harder parts to someone else."
+    },
+    {
+      "name": "customer_communication",
+      "score": 4,
+      "confidence": "high",
+      "evidence": [
+        {
+          "quote": "before I answer that, can I check what happens today when a claim comes back denied, because if your team already has a workaround I do not want to break it"
+        }
+      ],
+      "rationale": "Diagnosed before prescribing, under role play pressure, and asked about the existing workaround rather than pitching over it."
+    },
+    {
+      "name": "ambiguity_and_ownership",
+      "score": 4,
+      "confidence": "high",
+      "evidence": [
+        {
+          "quote": "the rollout plan assumed every site had the same intake form, and they did not, so I sat with two sites for a day each and wrote down the differences before we built anything else"
+        }
+      ],
+      "rationale": "Found the wrong assumption in the plan and spent real time on site resolving it before building, which is the deployment behavior the role needs."
+    },
+    {
+      "name": "domain_motivation",
+      "score": 4,
+      "confidence": "high",
+      "evidence": [
+        {
+          "quote": "I spent two years in a billing office watching denials get resubmitted with one field changed and no note about why, and I have wanted to work on that since"
+        }
+      ],
+      "rationale": "Specific, first hand, and aimed at the exact workflow the role touches."
+    },
+    {
+      "name": "practical_fit",
+      "score": null,
+      "confidence": "high",
+      "evidence": [],
+      "rationale": "The screen ran out of time before logistics were discussed."
+    }
+  ],
+  "overall_recommendation": "advance",
+  "recommendation_override": {
+    "recommendation": "hold",
+    "reason": "The rule reaches advance on three dimensions at 3 or higher, but the single weakest score is technical_depth on an engineering requisition, and practical_fit is entirely unevidenced. A technical round should resolve the depth question before the panel spends another hour."
+  },
+  "overall_rationale": "Three dimensions score 4 and none scores 1, so the recommendation rule gives advance and overall_recommendation carries it. The customer facing evidence is the strongest in this set. The rule cannot see that the weakest scored dimension is the one an engineering role hires for, so that objection is recorded in recommendation_override rather than by changing the verdict.",
+  "unknowns": [
+    "What did she actually build versus specify on the Cedarbrook automation?",
+    "Location, start date, and comp expectations were never discussed.",
+    "Can she reach a mechanism level answer with a technical interviewer asking?"
+  ],
+  "flags": []
+}

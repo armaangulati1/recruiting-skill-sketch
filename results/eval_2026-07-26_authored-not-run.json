@@ -1,0 +1,43 @@
+{
+  "model": "claude-haiku-4-5-20251001",
+  "cases_attempted": 3,
+  "cases_run": 0,
+  "structure": {
+    "cases_run": 0,
+    "cases_valid_schema": 0,
+    "cases_fully_grounded": 0,
+    "cases_following_recommendation_rule": 0,
+    "cases_bare_json_no_fence": 0,
+    "ungrounded_quote_count": 0
+  },
+  "summary": {
+    "n_cases": 0
+  },
+  "usage": {
+    "model": "claude-haiku-4-5-20251001",
+    "api_calls": 0,
+    "cache_hits": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "est_cost_usd": 0.0,
+    "usd_cap": 1.0,
+    "call_cap": 12
+  },
+  "records": [
+    {
+      "candidate_id": "SN-001",
+      "status": "not_run",
+      "reason": "ANTHROPIC_API_KEY is not set. Export it, or run with --offline to use only cached responses."
+    },
+    {
+      "candidate_id": "SN-004",
+      "status": "not_run",
+      "reason": "ANTHROPIC_API_KEY is not set. Export it, or run with --offline to use only cached responses."
+    },
+    {
+      "candidate_id": "SN-007",
+      "status": "not_run",
+      "reason": "ANTHROPIC_API_KEY is not set. Export it, or run with --offline to use only cached responses."
+    }
+  ]
+}

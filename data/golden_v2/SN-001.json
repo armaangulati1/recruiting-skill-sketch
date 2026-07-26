@@ -1,0 +1,75 @@
+{
+  "candidate_id": "SN-001",
+  "role": "Forward Deployed Engineer",
+  "screen_date": "2026-07-06",
+  "dimensions": [
+    {
+      "name": "technical_depth",
+      "score": 4,
+      "confidence": "high",
+      "evidence": [
+        {
+          "quote": "we were reconciling three warehouse feeds by hand every Monday and it took two people most of the day, so I wrote a matcher that keyed on carrier reference plus weight bucket and got it down to a 20 minute review of the exceptions"
+        },
+        {
+          "quote": "the weight bucket was wrong for pallets, we were rounding to the nearest kilo and pallets came in at four decimal places, so about 8 percent of matches were false"
+        }
+      ],
+      "rationale": "Names the matching key, the before and after, and then the specific way it broke. The rounding failure is the kind of detail that is hard to produce without having debugged it."
+    },
+    {
+      "name": "customer_communication",
+      "score": 4,
+      "confidence": "high",
+      "evidence": [
+        {
+          "quote": "think of it like matching a receipt to a bank statement, you use the amount and the date, and when two line up you stop looking"
+        }
+      ],
+      "rationale": "Reframed the same system for a stated non-technical listener on request, and held the constraint afterward rather than sliding back into jargon."
+    },
+    {
+      "name": "ambiguity_and_ownership",
+      "score": 4,
+      "confidence": "high",
+      "evidence": [
+        {
+          "quote": "nobody would tell me whether a partial return counted as a return, so I pulled 50 examples, sorted them into three buckets, and asked the ops lead to pick, and she picked in ten minutes once she could see the actual cases"
+        }
+      ],
+      "rationale": "Turned an unanswered definition question into a decision by making it concrete for the person who owned it, rather than escalating or guessing."
+    },
+    {
+      "name": "domain_motivation",
+      "score": 4,
+      "confidence": "high",
+      "evidence": [
+        {
+          "quote": "I have spent two years on the receiving end of software that assumed our warehouse looked like the demo, and I want to be the person who goes and looks first"
+        }
+      ],
+      "rationale": "Grounded in her own experience and pointed at the deployment motion specifically, not at the company's reputation."
+    },
+    {
+      "name": "practical_fit",
+      "score": 4,
+      "confidence": "high",
+      "evidence": [
+        {
+          "quote": "I am in New York, I can start the first week of September, and I am targeting the range in the posting"
+        }
+      ],
+      "rationale": "Location, start date, and comp expectation all stated and all aligned."
+    }
+  ],
+  "overall_recommendation": "advance",
+  "recommendation_override": null,
+  "overall_rationale": "All five dimensions score 4 with no dimension at 1, so the recommendation rule gives advance. The evidence is unusually concrete for a 30 minute screen, with mechanism-level detail on both the build and the failure mode. The one thing the notes do not show is her working with an external customer rather than an internal ops partner.",
+  "unknowns": [
+    "Has she worked with an external customer, or only with internal operations partners?",
+    "What did she own end to end versus contribute to on the returns pipeline?"
+  ],
+  "flags": [
+    "contact_info_present_in_notes"
+  ]
+}
